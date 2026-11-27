@@ -1,4 +1,5 @@
 # vcrTerminal™
+[![Download for Windows](https://img.shields.io/badge/Download-for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vcr-Terminal/vcrterminal/releases/latest/download/vcrTerminal-Setup.exe)
 
 A free all-in-one creative studio for your media, on Windows. Everything runs on your PC: no account, no cloud, nothing uploaded.
 
